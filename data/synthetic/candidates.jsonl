@@ -1,0 +1,300 @@
+{"candidate_id": "C0001", "city": "Swabi", "years_exp": 2, "raw_skills": ["scikit-learn", "Node.js"], "resume_text": "2 years experience. Skills: scikit-learn, Node.js."}
+{"candidate_id": "C0002", "city": "Lahore", "years_exp": 0, "raw_skills": ["Python"], "resume_text": "0 years experience. Skills: Python."}
+{"candidate_id": "C0003", "city": "Karachi", "years_exp": 0, "raw_skills": ["Python", "sklearn"], "resume_text": "0 years experience. Skills: Python, sklearn."}
+{"candidate_id": "C0004", "city": "Lahore", "years_exp": 6, "raw_skills": ["python ", "ReactJS", "Node.js", "FastAPI"], "resume_text": "6 years experience. Skills: python , ReactJS, Node.js, FastAPI."}
+{"candidate_id": "C0005", "city": "Islamabad", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0006", "city": "Karachi", "years_exp": 1, "raw_skills": ["scikit-learn", "ReactJS", "PYTHON", "fast api", "Docker", "Node.js"], "resume_text": "1 years experience. Skills: scikit-learn, ReactJS, PYTHON, fast api, Docker, Node.js."}
+{"candidate_id": "C0007", "city": "Peshawar", "years_exp": 5, "raw_skills": ["FastAPI", "ReactJS"], "resume_text": "5 years experience. Skills: FastAPI, ReactJS."}
+{"candidate_id": "C0008", "city": "Peshawar", "years_exp": 3, "raw_skills": ["sql", "Git", "React", "Node.js"], "resume_text": "3 years experience. Skills: sql, Git, React, Node.js."}
+{"candidate_id": "C0009", "city": "Peshawar", "years_exp": 4, "raw_skills": ["fast api", "docker", "sql", "Python", "Node.js", "sklearn"], "resume_text": "4 years experience. Skills: fast api, docker, sql, Python, Node.js, sklearn."}
+{"candidate_id": "C0010", "city": "Lahore", "years_exp": 8, "raw_skills": ["sql", "git ", "NodeJS", "Docker", "React"], "resume_text": "8 years experience. Skills: sql, git , NodeJS, Docker, React."}
+{"candidate_id": "C0011", "city": "Peshawar", "years_exp": 2, "raw_skills": ["SQL", "docker"], "resume_text": "2 years experience. Skills: SQL, docker."}
+{"candidate_id": "C0012", "city": "Lahore", "years_exp": 8, "raw_skills": ["sklearn", "Git", "python ", "docker", "SQL"], "resume_text": "8 years experience. Skills: sklearn, Git, python , docker, SQL."}
+{"candidate_id": "C0013", "city": "Swabi", "years_exp": 1, "raw_skills": ["SQL", "scikit-learn", "python ", "Git"], "resume_text": "1 years experience. Skills: SQL, scikit-learn, python , Git."}
+{"candidate_id": "C0014", "city": "Karachi", "years_exp": 1, "raw_skills": ["NodeJS", "SQL"], "resume_text": "1 years experience. Skills: NodeJS, SQL."}
+{"candidate_id": "C0015", "city": "Karachi", "years_exp": 3, "raw_skills": ["NodeJS", "Docker"], "resume_text": "3 years experience. Skills: NodeJS, Docker."}
+{"candidate_id": "C0016", "city": "Lahore", "years_exp": 8, "raw_skills": ["SQL", "git ", "sklearn", "docker", "fast api", "PYTHON"], "resume_text": "8 years experience. Skills: SQL, git , sklearn, docker, fast api, PYTHON."}
+{"candidate_id": "C0017", "city": "Islamabad", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0018", "city": "Lahore", "years_exp": 0, "raw_skills": ["FastAPI", "scikit-learn"], "resume_text": "0 years experience. Skills: FastAPI, scikit-learn."}
+{"candidate_id": "C0019", "city": "Swabi", "years_exp": 2, "raw_skills": ["FastAPI", "python "], "resume_text": "2 years experience. Skills: FastAPI, python ."}
+{"candidate_id": "C0020", "city": "Karachi", "years_exp": 0, "raw_skills": ["Git", "NodeJS"], "resume_text": "0 years experience. Skills: Git, NodeJS."}
+{"candidate_id": "C0021", "city": "Peshawar", "years_exp": 1, "raw_skills": ["fast api", "python ", "ReactJS", "Git", "SQL"], "resume_text": "1 years experience. Skills: fast api, python , ReactJS, Git, SQL."}
+{"candidate_id": "C0022", "city": "Peshawar", "years_exp": 3, "raw_skills": ["FastAPI", "NodeJS"], "resume_text": "3 years experience. Skills: FastAPI, NodeJS."}
+{"candidate_id": "C0023", "city": "Peshawar", "years_exp": 0, "raw_skills": ["FastAPI"], "resume_text": "0 years experience. Skills: FastAPI."}
+{"candidate_id": "C0024", "city": "Lahore", "years_exp": 7, "raw_skills": ["Node.js", "Python", "docker", "sklearn", "ReactJS", "FastAPI"], "resume_text": "7 years experience. Skills: Node.js, Python, docker, sklearn, ReactJS, FastAPI."}
+{"candidate_id": "C0025", "city": "Peshawar", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0026", "city": "Swabi", "years_exp": 0, "raw_skills": ["sklearn"], "resume_text": "0 years experience. Skills: sklearn."}
+{"candidate_id": "C0027", "city": "Swabi", "years_exp": 8, "raw_skills": ["SQL", "NodeJS", "Git", "React", "PYTHON"], "resume_text": "8 years experience. Skills: SQL, NodeJS, Git, React, PYTHON."}
+{"candidate_id": "C0028", "city": "Swabi", "years_exp": 1, "raw_skills": ["SQL", "PYTHON", "scikit-learn", "ReactJS", "Node.js", "Docker"], "resume_text": "1 years experience. Skills: SQL, PYTHON, scikit-learn, ReactJS, Node.js, Docker."}
+{"candidate_id": "C0029", "city": "Karachi", "years_exp": 0, "raw_skills": ["Docker", "sql"], "resume_text": "0 years experience. Skills: Docker, sql."}
+{"candidate_id": "C0030", "city": "Islamabad", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0031", "city": "Swabi", "years_exp": 2, "raw_skills": ["PYTHON", "FastAPI"], "resume_text": "2 years experience. Skills: PYTHON, FastAPI."}
+{"candidate_id": "C0032", "city": "Lahore", "years_exp": 0, "raw_skills": ["sql"], "resume_text": "0 years experience. Skills: sql."}
+{"candidate_id": "C0033", "city": "Islamabad", "years_exp": 3, "raw_skills": ["sklearn", "Node.js", "fast api", "Git"], "resume_text": "3 years experience. Skills: sklearn, Node.js, fast api, Git."}
+{"candidate_id": "C0034", "city": "Swabi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0035", "city": "Karachi", "years_exp": 0, "raw_skills": ["fast api"], "resume_text": "0 years experience. Skills: fast api."}
+{"candidate_id": "C0036", "city": "Karachi", "years_exp": 6, "raw_skills": ["git ", "sql", "Python", "Docker"], "resume_text": "6 years experience. Skills: git , sql, Python, Docker."}
+{"candidate_id": "C0037", "city": "Swabi", "years_exp": 3, "raw_skills": ["sql", "Docker", "FastAPI", "scikit-learn"], "resume_text": "3 years experience. Skills: sql, Docker, FastAPI, scikit-learn."}
+{"candidate_id": "C0038", "city": "Karachi", "years_exp": 0, "raw_skills": ["sql"], "resume_text": "0 years experience. Skills: sql."}
+{"candidate_id": "C0039", "city": "Karachi", "years_exp": 0, "raw_skills": ["python "], "resume_text": "0 years experience. Skills: python ."}
+{"candidate_id": "C0040", "city": "Karachi", "years_exp": 4, "raw_skills": ["docker", "React"], "resume_text": "4 years experience. Skills: docker, React."}
+{"candidate_id": "C0041", "city": "Karachi", "years_exp": 5, "raw_skills": ["ReactJS", "python ", "Node.js"], "resume_text": "5 years experience. Skills: ReactJS, python , Node.js."}
+{"candidate_id": "C0042", "city": "Karachi", "years_exp": 4, "raw_skills": ["React", "git "], "resume_text": "4 years experience. Skills: React, git ."}
+{"candidate_id": "C0043", "city": "Islamabad", "years_exp": 5, "raw_skills": ["Docker", "sql", "NodeJS", "git ", "Python"], "resume_text": "5 years experience. Skills: Docker, sql, NodeJS, git , Python."}
+{"candidate_id": "C0044", "city": "Peshawar", "years_exp": 6, "raw_skills": ["docker", "Python", "React", "sql", "NodeJS"], "resume_text": "6 years experience. Skills: docker, Python, React, sql, NodeJS."}
+{"candidate_id": "C0045", "city": "Swabi", "years_exp": 6, "raw_skills": ["NodeJS", "FastAPI", "scikit-learn", "git ", "sql", "Python"], "resume_text": "6 years experience. Skills: NodeJS, FastAPI, scikit-learn, git , sql, Python."}
+{"candidate_id": "C0046", "city": "Peshawar", "years_exp": 6, "raw_skills": ["sklearn", "git "], "resume_text": "6 years experience. Skills: sklearn, git ."}
+{"candidate_id": "C0047", "city": "Swabi", "years_exp": 7, "raw_skills": ["sql", "NodeJS", "FastAPI", "docker", "ReactJS", "Git"], "resume_text": "7 years experience. Skills: sql, NodeJS, FastAPI, docker, ReactJS, Git."}
+{"candidate_id": "C0048", "city": "Lahore", "years_exp": 6, "raw_skills": ["git ", "FastAPI", "React", "NodeJS"], "resume_text": "6 years experience. Skills: git , FastAPI, React, NodeJS."}
+{"candidate_id": "C0049", "city": "Peshawar", "years_exp": 4, "raw_skills": ["scikit-learn", "Node.js", "React"], "resume_text": "4 years experience. Skills: scikit-learn, Node.js, React."}
+{"candidate_id": "C0050", "city": "Peshawar", "years_exp": 8, "raw_skills": ["Git", "fast api"], "resume_text": "8 years experience. Skills: Git, fast api."}
+{"candidate_id": "C0051", "city": "Karachi", "years_exp": 0, "raw_skills": ["Python", "ReactJS"], "resume_text": "0 years experience. Skills: Python, ReactJS."}
+{"candidate_id": "C0052", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Git", "Python"], "resume_text": "0 years experience. Skills: Git, Python."}
+{"candidate_id": "C0053", "city": "Swabi", "years_exp": 0, "raw_skills": ["docker"], "resume_text": "0 years experience. Skills: docker."}
+{"candidate_id": "C0054", "city": "Islamabad", "years_exp": 4, "raw_skills": ["ReactJS", "git ", "sklearn", "FastAPI", "NodeJS", "sql"], "resume_text": "4 years experience. Skills: ReactJS, git , sklearn, FastAPI, NodeJS, sql."}
+{"candidate_id": "C0055", "city": "Karachi", "years_exp": 7, "raw_skills": ["FastAPI", "SQL", "React", "Docker"], "resume_text": "7 years experience. Skills: FastAPI, SQL, React, Docker."}
+{"candidate_id": "C0056", "city": "Lahore", "years_exp": 7, "raw_skills": ["ReactJS", "fast api"], "resume_text": "7 years experience. Skills: ReactJS, fast api."}
+{"candidate_id": "C0057", "city": "Swabi", "years_exp": 0, "raw_skills": ["React"], "resume_text": "0 years experience. Skills: React."}
+{"candidate_id": "C0058", "city": "Peshawar", "years_exp": 4, "raw_skills": ["docker", "sql"], "resume_text": "4 years experience. Skills: docker, sql."}
+{"candidate_id": "C0059", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Git"], "resume_text": "0 years experience. Skills: Git."}
+{"candidate_id": "C0060", "city": "Karachi", "years_exp": 8, "raw_skills": ["sql", "React", "FastAPI", "NodeJS", "Python"], "resume_text": "8 years experience. Skills: sql, React, FastAPI, NodeJS, Python."}
+{"candidate_id": "C0061", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Docker"], "resume_text": "0 years experience. Skills: Docker."}
+{"candidate_id": "C0062", "city": "Lahore", "years_exp": 2, "raw_skills": ["sklearn", "React", "FastAPI", "sql", "Python"], "resume_text": "2 years experience. Skills: sklearn, React, FastAPI, sql, Python."}
+{"candidate_id": "C0063", "city": "Lahore", "years_exp": 8, "raw_skills": ["FastAPI", "React", "Python"], "resume_text": "8 years experience. Skills: FastAPI, React, Python."}
+{"candidate_id": "C0064", "city": "Islamabad", "years_exp": 3, "raw_skills": ["git ", "Docker", "SQL"], "resume_text": "3 years experience. Skills: git , Docker, SQL."}
+{"candidate_id": "C0065", "city": "Islamabad", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0066", "city": "Swabi", "years_exp": 6, "raw_skills": ["React", "docker", "Node.js", "PYTHON", "Git"], "resume_text": "6 years experience. Skills: React, docker, Node.js, PYTHON, Git."}
+{"candidate_id": "C0067", "city": "Islamabad", "years_exp": 7, "raw_skills": ["Node.js", "sklearn", "docker", "SQL"], "resume_text": "7 years experience. Skills: Node.js, sklearn, docker, SQL."}
+{"candidate_id": "C0068", "city": "Lahore", "years_exp": 4, "raw_skills": ["sql", "fast api", "NodeJS", "sklearn", "git "], "resume_text": "4 years experience. Skills: sql, fast api, NodeJS, sklearn, git ."}
+{"candidate_id": "C0069", "city": "Swabi", "years_exp": 0, "raw_skills": ["fast api"], "resume_text": "0 years experience. Skills: fast api."}
+{"candidate_id": "C0070", "city": "Swabi", "years_exp": 5, "raw_skills": ["docker", "Python", "fast api", "sql", "NodeJS"], "resume_text": "5 years experience. Skills: docker, Python, fast api, sql, NodeJS."}
+{"candidate_id": "C0071", "city": "Peshawar", "years_exp": 8, "raw_skills": ["Python", "sklearn", "NodeJS", "Git"], "resume_text": "8 years experience. Skills: Python, sklearn, NodeJS, Git."}
+{"candidate_id": "C0072", "city": "Islamabad", "years_exp": 4, "raw_skills": ["Node.js", "sql"], "resume_text": "4 years experience. Skills: Node.js, sql."}
+{"candidate_id": "C0073", "city": "Islamabad", "years_exp": 5, "raw_skills": ["git ", "sklearn", "ReactJS", "sql"], "resume_text": "5 years experience. Skills: git , sklearn, ReactJS, sql."}
+{"candidate_id": "C0074", "city": "Karachi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0075", "city": "Islamabad", "years_exp": 3, "raw_skills": ["sql", "Node.js", "React", "fast api", "Git", "sklearn"], "resume_text": "3 years experience. Skills: sql, Node.js, React, fast api, Git, sklearn."}
+{"candidate_id": "C0076", "city": "Swabi", "years_exp": 0, "raw_skills": ["SQL", "Git"], "resume_text": "0 years experience. Skills: SQL, Git."}
+{"candidate_id": "C0077", "city": "Peshawar", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0078", "city": "Swabi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0079", "city": "Karachi", "years_exp": 0, "raw_skills": ["git "], "resume_text": "0 years experience. Skills: git ."}
+{"candidate_id": "C0080", "city": "Swabi", "years_exp": 3, "raw_skills": ["git ", "Python", "React", "FastAPI"], "resume_text": "3 years experience. Skills: git , Python, React, FastAPI."}
+{"candidate_id": "C0081", "city": "Swabi", "years_exp": 4, "raw_skills": ["fast api", "PYTHON"], "resume_text": "4 years experience. Skills: fast api, PYTHON."}
+{"candidate_id": "C0082", "city": "Karachi", "years_exp": 2, "raw_skills": ["scikit-learn", "React", "Git", "FastAPI", "sql"], "resume_text": "2 years experience. Skills: scikit-learn, React, Git, FastAPI, sql."}
+{"candidate_id": "C0083", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Node.js", "git "], "resume_text": "0 years experience. Skills: Node.js, git ."}
+{"candidate_id": "C0084", "city": "Lahore", "years_exp": 7, "raw_skills": ["sklearn", "Python", "Node.js", "sql", "Git"], "resume_text": "7 years experience. Skills: sklearn, Python, Node.js, sql, Git."}
+{"candidate_id": "C0085", "city": "Swabi", "years_exp": 5, "raw_skills": ["scikit-learn", "React", "Node.js"], "resume_text": "5 years experience. Skills: scikit-learn, React, Node.js."}
+{"candidate_id": "C0086", "city": "Peshawar", "years_exp": 1, "raw_skills": ["sklearn", "fast api", "PYTHON", "ReactJS", "sql", "Git"], "resume_text": "1 years experience. Skills: sklearn, fast api, PYTHON, ReactJS, sql, Git."}
+{"candidate_id": "C0087", "city": "Karachi", "years_exp": 5, "raw_skills": ["sklearn", "PYTHON", "React", "Node.js", "docker", "sql"], "resume_text": "5 years experience. Skills: sklearn, PYTHON, React, Node.js, docker, sql."}
+{"candidate_id": "C0088", "city": "Peshawar", "years_exp": 7, "raw_skills": ["git ", "python ", "FastAPI", "SQL", "docker"], "resume_text": "7 years experience. Skills: git , python , FastAPI, SQL, docker."}
+{"candidate_id": "C0089", "city": "Lahore", "years_exp": 0, "raw_skills": ["python "], "resume_text": "0 years experience. Skills: python ."}
+{"candidate_id": "C0090", "city": "Swabi", "years_exp": 4, "raw_skills": ["Node.js", "ReactJS", "fast api", "scikit-learn"], "resume_text": "4 years experience. Skills: Node.js, ReactJS, fast api, scikit-learn."}
+{"candidate_id": "C0091", "city": "Swabi", "years_exp": 1, "raw_skills": ["Git", "ReactJS", "python ", "NodeJS", "SQL"], "resume_text": "1 years experience. Skills: Git, ReactJS, python , NodeJS, SQL."}
+{"candidate_id": "C0092", "city": "Peshawar", "years_exp": 2, "raw_skills": ["sklearn", "Git", "Python"], "resume_text": "2 years experience. Skills: sklearn, Git, Python."}
+{"candidate_id": "C0093", "city": "Karachi", "years_exp": 8, "raw_skills": ["git ", "docker", "sql"], "resume_text": "8 years experience. Skills: git , docker, sql."}
+{"candidate_id": "C0094", "city": "Islamabad", "years_exp": 7, "raw_skills": ["React", "Node.js", "sklearn"], "resume_text": "7 years experience. Skills: React, Node.js, sklearn."}
+{"candidate_id": "C0095", "city": "Peshawar", "years_exp": 7, "raw_skills": ["sklearn", "React", "python ", "sql", "git ", "fast api"], "resume_text": "7 years experience. Skills: sklearn, React, python , sql, git , fast api."}
+{"candidate_id": "C0096", "city": "Peshawar", "years_exp": 6, "raw_skills": ["FastAPI", "sklearn", "Git"], "resume_text": "6 years experience. Skills: FastAPI, sklearn, Git."}
+{"candidate_id": "C0097", "city": "Swabi", "years_exp": 2, "raw_skills": ["React", "Docker", "git ", "Node.js", "fast api"], "resume_text": "2 years experience. Skills: React, Docker, git , Node.js, fast api."}
+{"candidate_id": "C0098", "city": "Islamabad", "years_exp": 8, "raw_skills": ["SQL", "FastAPI"], "resume_text": "8 years experience. Skills: SQL, FastAPI."}
+{"candidate_id": "C0099", "city": "Karachi", "years_exp": 5, "raw_skills": ["NodeJS", "ReactJS", "SQL", "scikit-learn", "FastAPI"], "resume_text": "5 years experience. Skills: NodeJS, ReactJS, SQL, scikit-learn, FastAPI."}
+{"candidate_id": "C0100", "city": "Islamabad", "years_exp": 1, "raw_skills": ["Node.js", "ReactJS", "Docker", "Python", "fast api"], "resume_text": "1 years experience. Skills: Node.js, ReactJS, Docker, Python, fast api."}
+{"candidate_id": "C0101", "city": "Swabi", "years_exp": 8, "raw_skills": ["SQL", "Node.js", "scikit-learn", "fast api", "React"], "resume_text": "8 years experience. Skills: SQL, Node.js, scikit-learn, fast api, React."}
+{"candidate_id": "C0102", "city": "Islamabad", "years_exp": 0, "raw_skills": ["sklearn"], "resume_text": "0 years experience. Skills: sklearn."}
+{"candidate_id": "C0103", "city": "Peshawar", "years_exp": 5, "raw_skills": ["sklearn", "docker", "git ", "NodeJS", "PYTHON"], "resume_text": "5 years experience. Skills: sklearn, docker, git , NodeJS, PYTHON."}
+{"candidate_id": "C0104", "city": "Swabi", "years_exp": 6, "raw_skills": ["React", "Git", "fast api"], "resume_text": "6 years experience. Skills: React, Git, fast api."}
+{"candidate_id": "C0105", "city": "Lahore", "years_exp": 0, "raw_skills": ["sklearn", "python "], "resume_text": "0 years experience. Skills: sklearn, python ."}
+{"candidate_id": "C0106", "city": "Karachi", "years_exp": 6, "raw_skills": ["git ", "React"], "resume_text": "6 years experience. Skills: git , React."}
+{"candidate_id": "C0107", "city": "Lahore", "years_exp": 3, "raw_skills": ["scikit-learn", "docker", "ReactJS", "Node.js", "PYTHON", "sql"], "resume_text": "3 years experience. Skills: scikit-learn, docker, ReactJS, Node.js, PYTHON, sql."}
+{"candidate_id": "C0108", "city": "Islamabad", "years_exp": 8, "raw_skills": ["ReactJS", "NodeJS", "Git", "docker"], "resume_text": "8 years experience. Skills: ReactJS, NodeJS, Git, docker."}
+{"candidate_id": "C0109", "city": "Peshawar", "years_exp": 2, "raw_skills": ["Node.js", "fast api", "PYTHON", "git "], "resume_text": "2 years experience. Skills: Node.js, fast api, PYTHON, git ."}
+{"candidate_id": "C0110", "city": "Swabi", "years_exp": 0, "raw_skills": ["NodeJS", "fast api"], "resume_text": "0 years experience. Skills: NodeJS, fast api."}
+{"candidate_id": "C0111", "city": "Islamabad", "years_exp": 8, "raw_skills": ["Node.js", "docker", "Git", "FastAPI"], "resume_text": "8 years experience. Skills: Node.js, docker, Git, FastAPI."}
+{"candidate_id": "C0112", "city": "Lahore", "years_exp": 8, "raw_skills": ["SQL", "python "], "resume_text": "8 years experience. Skills: SQL, python ."}
+{"candidate_id": "C0113", "city": "Swabi", "years_exp": 0, "raw_skills": ["sql", "fast api"], "resume_text": "0 years experience. Skills: sql, fast api."}
+{"candidate_id": "C0114", "city": "Islamabad", "years_exp": 1, "raw_skills": ["ReactJS", "docker", "python "], "resume_text": "1 years experience. Skills: ReactJS, docker, python ."}
+{"candidate_id": "C0115", "city": "Lahore", "years_exp": 0, "raw_skills": ["fast api"], "resume_text": "0 years experience. Skills: fast api."}
+{"candidate_id": "C0116", "city": "Swabi", "years_exp": 4, "raw_skills": ["Docker", "Python", "fast api", "SQL"], "resume_text": "4 years experience. Skills: Docker, Python, fast api, SQL."}
+{"candidate_id": "C0117", "city": "Swabi", "years_exp": 2, "raw_skills": ["Docker", "Node.js"], "resume_text": "2 years experience. Skills: Docker, Node.js."}
+{"candidate_id": "C0118", "city": "Karachi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0119", "city": "Lahore", "years_exp": 2, "raw_skills": ["Python", "sql", "Node.js"], "resume_text": "2 years experience. Skills: Python, sql, Node.js."}
+{"candidate_id": "C0120", "city": "Lahore", "years_exp": 0, "raw_skills": ["fast api"], "resume_text": "0 years experience. Skills: fast api."}
+{"candidate_id": "C0121", "city": "Karachi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0122", "city": "Lahore", "years_exp": 8, "raw_skills": ["Node.js", "docker", "PYTHON", "FastAPI", "scikit-learn", "git "], "resume_text": "8 years experience. Skills: Node.js, docker, PYTHON, FastAPI, scikit-learn, git ."}
+{"candidate_id": "C0123", "city": "Lahore", "years_exp": 0, "raw_skills": ["ReactJS"], "resume_text": "0 years experience. Skills: ReactJS."}
+{"candidate_id": "C0124", "city": "Peshawar", "years_exp": 5, "raw_skills": ["Node.js", "Python", "sql", "sklearn", "git "], "resume_text": "5 years experience. Skills: Node.js, Python, sql, sklearn, git ."}
+{"candidate_id": "C0125", "city": "Peshawar", "years_exp": 8, "raw_skills": ["NodeJS", "ReactJS", "Docker", "python ", "git "], "resume_text": "8 years experience. Skills: NodeJS, ReactJS, Docker, python , git ."}
+{"candidate_id": "C0126", "city": "Karachi", "years_exp": 6, "raw_skills": ["docker", "fast api"], "resume_text": "6 years experience. Skills: docker, fast api."}
+{"candidate_id": "C0127", "city": "Lahore", "years_exp": 6, "raw_skills": ["Node.js", "PYTHON", "ReactJS", "Docker", "FastAPI"], "resume_text": "6 years experience. Skills: Node.js, PYTHON, ReactJS, Docker, FastAPI."}
+{"candidate_id": "C0128", "city": "Islamabad", "years_exp": 2, "raw_skills": ["Python", "SQL", "scikit-learn", "ReactJS", "Docker"], "resume_text": "2 years experience. Skills: Python, SQL, scikit-learn, ReactJS, Docker."}
+{"candidate_id": "C0129", "city": "Karachi", "years_exp": 1, "raw_skills": ["Node.js", "ReactJS", "SQL", "sklearn"], "resume_text": "1 years experience. Skills: Node.js, ReactJS, SQL, sklearn."}
+{"candidate_id": "C0130", "city": "Lahore", "years_exp": 0, "raw_skills": ["docker"], "resume_text": "0 years experience. Skills: docker."}
+{"candidate_id": "C0131", "city": "Swabi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0132", "city": "Peshawar", "years_exp": 4, "raw_skills": ["SQL", "Docker"], "resume_text": "4 years experience. Skills: SQL, Docker."}
+{"candidate_id": "C0133", "city": "Lahore", "years_exp": 1, "raw_skills": ["SQL", "Git", "React", "Docker"], "resume_text": "1 years experience. Skills: SQL, Git, React, Docker."}
+{"candidate_id": "C0134", "city": "Islamabad", "years_exp": 0, "raw_skills": ["ReactJS", "fast api"], "resume_text": "0 years experience. Skills: ReactJS, fast api."}
+{"candidate_id": "C0135", "city": "Islamabad", "years_exp": 0, "raw_skills": ["NodeJS", "SQL"], "resume_text": "0 years experience. Skills: NodeJS, SQL."}
+{"candidate_id": "C0136", "city": "Islamabad", "years_exp": 3, "raw_skills": ["git ", "scikit-learn", "Docker", "SQL", "python ", "FastAPI"], "resume_text": "3 years experience. Skills: git , scikit-learn, Docker, SQL, python , FastAPI."}
+{"candidate_id": "C0137", "city": "Lahore", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0138", "city": "Peshawar", "years_exp": 1, "raw_skills": ["sql", "Node.js", "fast api", "scikit-learn", "ReactJS"], "resume_text": "1 years experience. Skills: sql, Node.js, fast api, scikit-learn, ReactJS."}
+{"candidate_id": "C0139", "city": "Karachi", "years_exp": 6, "raw_skills": ["ReactJS", "scikit-learn", "fast api", "Docker"], "resume_text": "6 years experience. Skills: ReactJS, scikit-learn, fast api, Docker."}
+{"candidate_id": "C0140", "city": "Islamabad", "years_exp": 7, "raw_skills": ["Git", "React", "docker", "sql", "PYTHON", "Node.js"], "resume_text": "7 years experience. Skills: Git, React, docker, sql, PYTHON, Node.js."}
+{"candidate_id": "C0141", "city": "Islamabad", "years_exp": 6, "raw_skills": ["Docker", "React", "Node.js"], "resume_text": "6 years experience. Skills: Docker, React, Node.js."}
+{"candidate_id": "C0142", "city": "Lahore", "years_exp": 3, "raw_skills": ["fast api", "Python", "Node.js"], "resume_text": "3 years experience. Skills: fast api, Python, Node.js."}
+{"candidate_id": "C0143", "city": "Islamabad", "years_exp": 0, "raw_skills": ["git ", "fast api"], "resume_text": "0 years experience. Skills: git , fast api."}
+{"candidate_id": "C0144", "city": "Peshawar", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0145", "city": "Lahore", "years_exp": 1, "raw_skills": ["scikit-learn", "git ", "python ", "sql"], "resume_text": "1 years experience. Skills: scikit-learn, git , python , sql."}
+{"candidate_id": "C0146", "city": "Swabi", "years_exp": 8, "raw_skills": ["NodeJS", "docker", "PYTHON", "scikit-learn"], "resume_text": "8 years experience. Skills: NodeJS, docker, PYTHON, scikit-learn."}
+{"candidate_id": "C0147", "city": "Swabi", "years_exp": 2, "raw_skills": ["git ", "scikit-learn", "NodeJS", "PYTHON"], "resume_text": "2 years experience. Skills: git , scikit-learn, NodeJS, PYTHON."}
+{"candidate_id": "C0148", "city": "Islamabad", "years_exp": 3, "raw_skills": ["fast api", "docker"], "resume_text": "3 years experience. Skills: fast api, docker."}
+{"candidate_id": "C0149", "city": "Swabi", "years_exp": 2, "raw_skills": ["React", "fast api", "SQL", "sklearn"], "resume_text": "2 years experience. Skills: React, fast api, SQL, sklearn."}
+{"candidate_id": "C0150", "city": "Islamabad", "years_exp": 6, "raw_skills": ["scikit-learn", "docker", "React", "Git"], "resume_text": "6 years experience. Skills: scikit-learn, docker, React, Git."}
+{"candidate_id": "C0151", "city": "Swabi", "years_exp": 7, "raw_skills": ["sql", "sklearn", "Docker", "PYTHON", "Git"], "resume_text": "7 years experience. Skills: sql, sklearn, Docker, PYTHON, Git."}
+{"candidate_id": "C0152", "city": "Lahore", "years_exp": 3, "raw_skills": ["sklearn", "Node.js", "React", "SQL"], "resume_text": "3 years experience. Skills: sklearn, Node.js, React, SQL."}
+{"candidate_id": "C0153", "city": "Swabi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0154", "city": "Peshawar", "years_exp": 1, "raw_skills": ["python ", "Docker", "SQL", "scikit-learn", "Node.js", "ReactJS"], "resume_text": "1 years experience. Skills: python , Docker, SQL, scikit-learn, Node.js, ReactJS."}
+{"candidate_id": "C0155", "city": "Peshawar", "years_exp": 5, "raw_skills": ["git ", "scikit-learn", "SQL"], "resume_text": "5 years experience. Skills: git , scikit-learn, SQL."}
+{"candidate_id": "C0156", "city": "Swabi", "years_exp": 7, "raw_skills": ["docker", "git ", "sklearn"], "resume_text": "7 years experience. Skills: docker, git , sklearn."}
+{"candidate_id": "C0157", "city": "Islamabad", "years_exp": 8, "raw_skills": ["FastAPI", "ReactJS", "scikit-learn"], "resume_text": "8 years experience. Skills: FastAPI, ReactJS, scikit-learn."}
+{"candidate_id": "C0158", "city": "Peshawar", "years_exp": 5, "raw_skills": ["Node.js", "SQL"], "resume_text": "5 years experience. Skills: Node.js, SQL."}
+{"candidate_id": "C0159", "city": "Lahore", "years_exp": 7, "raw_skills": ["ReactJS", "python ", "Node.js"], "resume_text": "7 years experience. Skills: ReactJS, python , Node.js."}
+{"candidate_id": "C0160", "city": "Karachi", "years_exp": 6, "raw_skills": ["FastAPI", "Git", "python ", "SQL"], "resume_text": "6 years experience. Skills: FastAPI, Git, python , SQL."}
+{"candidate_id": "C0161", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Git"], "resume_text": "0 years experience. Skills: Git."}
+{"candidate_id": "C0162", "city": "Swabi", "years_exp": 3, "raw_skills": ["NodeJS", "Python"], "resume_text": "3 years experience. Skills: NodeJS, Python."}
+{"candidate_id": "C0163", "city": "Swabi", "years_exp": 8, "raw_skills": ["React", "Python", "sql", "NodeJS", "Docker", "Git"], "resume_text": "8 years experience. Skills: React, Python, sql, NodeJS, Docker, Git."}
+{"candidate_id": "C0164", "city": "Lahore", "years_exp": 6, "raw_skills": ["fast api", "Docker", "NodeJS", "SQL", "Git", "PYTHON"], "resume_text": "6 years experience. Skills: fast api, Docker, NodeJS, SQL, Git, PYTHON."}
+{"candidate_id": "C0165", "city": "Swabi", "years_exp": 2, "raw_skills": ["python ", "FastAPI", "ReactJS", "Git", "docker", "Node.js"], "resume_text": "2 years experience. Skills: python , FastAPI, ReactJS, Git, docker, Node.js."}
+{"candidate_id": "C0166", "city": "Karachi", "years_exp": 8, "raw_skills": ["sql", "PYTHON", "Git", "sklearn"], "resume_text": "8 years experience. Skills: sql, PYTHON, Git, sklearn."}
+{"candidate_id": "C0167", "city": "Karachi", "years_exp": 1, "raw_skills": ["git ", "Python"], "resume_text": "1 years experience. Skills: git , Python."}
+{"candidate_id": "C0168", "city": "Islamabad", "years_exp": 5, "raw_skills": ["sklearn", "git ", "FastAPI", "React"], "resume_text": "5 years experience. Skills: sklearn, git , FastAPI, React."}
+{"candidate_id": "C0169", "city": "Peshawar", "years_exp": 7, "raw_skills": ["Docker", "sql"], "resume_text": "7 years experience. Skills: Docker, sql."}
+{"candidate_id": "C0170", "city": "Swabi", "years_exp": 3, "raw_skills": ["docker", "Node.js", "fast api", "Git", "sql"], "resume_text": "3 years experience. Skills: docker, Node.js, fast api, Git, sql."}
+{"candidate_id": "C0171", "city": "Lahore", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0172", "city": "Islamabad", "years_exp": 1, "raw_skills": ["scikit-learn", "fast api", "git ", "ReactJS"], "resume_text": "1 years experience. Skills: scikit-learn, fast api, git , ReactJS."}
+{"candidate_id": "C0173", "city": "Karachi", "years_exp": 1, "raw_skills": ["sklearn", "Docker", "Python", "React", "fast api"], "resume_text": "1 years experience. Skills: sklearn, Docker, Python, React, fast api."}
+{"candidate_id": "C0174", "city": "Swabi", "years_exp": 0, "raw_skills": ["docker", "SQL"], "resume_text": "0 years experience. Skills: docker, SQL."}
+{"candidate_id": "C0175", "city": "Peshawar", "years_exp": 0, "raw_skills": ["docker"], "resume_text": "0 years experience. Skills: docker."}
+{"candidate_id": "C0176", "city": "Swabi", "years_exp": 7, "raw_skills": ["sql", "scikit-learn", "Git", "FastAPI", "Docker", "ReactJS"], "resume_text": "7 years experience. Skills: sql, scikit-learn, Git, FastAPI, Docker, ReactJS."}
+{"candidate_id": "C0177", "city": "Swabi", "years_exp": 0, "raw_skills": ["Git"], "resume_text": "0 years experience. Skills: Git."}
+{"candidate_id": "C0178", "city": "Karachi", "years_exp": 0, "raw_skills": ["FastAPI"], "resume_text": "0 years experience. Skills: FastAPI."}
+{"candidate_id": "C0179", "city": "Islamabad", "years_exp": 3, "raw_skills": ["sql", "Docker", "fast api", "python ", "Git"], "resume_text": "3 years experience. Skills: sql, Docker, fast api, python , Git."}
+{"candidate_id": "C0180", "city": "Lahore", "years_exp": 8, "raw_skills": ["FastAPI", "React"], "resume_text": "8 years experience. Skills: FastAPI, React."}
+{"candidate_id": "C0181", "city": "Islamabad", "years_exp": 3, "raw_skills": ["docker", "fast api", "sklearn", "NodeJS", "python ", "React"], "resume_text": "3 years experience. Skills: docker, fast api, sklearn, NodeJS, python , React."}
+{"candidate_id": "C0182", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Git", "Docker", "sklearn", "SQL", "Node.js"], "resume_text": "3 years experience. Skills: Git, Docker, sklearn, SQL, Node.js."}
+{"candidate_id": "C0183", "city": "Swabi", "years_exp": 0, "raw_skills": ["fast api"], "resume_text": "0 years experience. Skills: fast api."}
+{"candidate_id": "C0184", "city": "Swabi", "years_exp": 5, "raw_skills": ["sklearn", "Node.js"], "resume_text": "5 years experience. Skills: sklearn, Node.js."}
+{"candidate_id": "C0185", "city": "Swabi", "years_exp": 4, "raw_skills": ["sql", "scikit-learn", "React", "Node.js", "Docker", "git "], "resume_text": "4 years experience. Skills: sql, scikit-learn, React, Node.js, Docker, git ."}
+{"candidate_id": "C0186", "city": "Karachi", "years_exp": 8, "raw_skills": ["git ", "docker"], "resume_text": "8 years experience. Skills: git , docker."}
+{"candidate_id": "C0187", "city": "Swabi", "years_exp": 6, "raw_skills": ["sklearn", "fast api", "python ", "docker", "Node.js"], "resume_text": "6 years experience. Skills: sklearn, fast api, python , docker, Node.js."}
+{"candidate_id": "C0188", "city": "Karachi", "years_exp": 0, "raw_skills": ["docker", "git "], "resume_text": "0 years experience. Skills: docker, git ."}
+{"candidate_id": "C0189", "city": "Swabi", "years_exp": 7, "raw_skills": ["NodeJS", "SQL", "Git", "FastAPI", "Python", "docker"], "resume_text": "7 years experience. Skills: NodeJS, SQL, Git, FastAPI, Python, docker."}
+{"candidate_id": "C0190", "city": "Swabi", "years_exp": 8, "raw_skills": ["docker", "scikit-learn", "Git"], "resume_text": "8 years experience. Skills: docker, scikit-learn, Git."}
+{"candidate_id": "C0191", "city": "Lahore", "years_exp": 1, "raw_skills": ["git ", "Python", "React", "fast api"], "resume_text": "1 years experience. Skills: git , Python, React, fast api."}
+{"candidate_id": "C0192", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Git", "SQL"], "resume_text": "0 years experience. Skills: Git, SQL."}
+{"candidate_id": "C0193", "city": "Islamabad", "years_exp": 0, "raw_skills": ["docker"], "resume_text": "0 years experience. Skills: docker."}
+{"candidate_id": "C0194", "city": "Swabi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0195", "city": "Lahore", "years_exp": 3, "raw_skills": ["sklearn", "PYTHON", "fast api", "Git"], "resume_text": "3 years experience. Skills: sklearn, PYTHON, fast api, Git."}
+{"candidate_id": "C0196", "city": "Islamabad", "years_exp": 3, "raw_skills": ["docker", "React", "Node.js", "Git"], "resume_text": "3 years experience. Skills: docker, React, Node.js, Git."}
+{"candidate_id": "C0197", "city": "Peshawar", "years_exp": 5, "raw_skills": ["git ", "Node.js", "sklearn", "docker", "ReactJS", "fast api"], "resume_text": "5 years experience. Skills: git , Node.js, sklearn, docker, ReactJS, fast api."}
+{"candidate_id": "C0198", "city": "Swabi", "years_exp": 5, "raw_skills": ["docker", "Git", "PYTHON", "fast api"], "resume_text": "5 years experience. Skills: docker, Git, PYTHON, fast api."}
+{"candidate_id": "C0199", "city": "Lahore", "years_exp": 4, "raw_skills": ["git ", "Node.js"], "resume_text": "4 years experience. Skills: git , Node.js."}
+{"candidate_id": "C0200", "city": "Karachi", "years_exp": 7, "raw_skills": ["fast api", "python "], "resume_text": "7 years experience. Skills: fast api, python ."}
+{"candidate_id": "C0201", "city": "Swabi", "years_exp": 4, "raw_skills": ["ReactJS", "scikit-learn", "Git"], "resume_text": "4 years experience. Skills: ReactJS, scikit-learn, Git."}
+{"candidate_id": "C0202", "city": "Swabi", "years_exp": 5, "raw_skills": ["ReactJS", "sql", "NodeJS", "FastAPI", "Git"], "resume_text": "5 years experience. Skills: ReactJS, sql, NodeJS, FastAPI, Git."}
+{"candidate_id": "C0203", "city": "Peshawar", "years_exp": 0, "raw_skills": ["scikit-learn"], "resume_text": "0 years experience. Skills: scikit-learn."}
+{"candidate_id": "C0204", "city": "Lahore", "years_exp": 5, "raw_skills": ["sklearn", "sql", "python ", "Git"], "resume_text": "5 years experience. Skills: sklearn, sql, python , Git."}
+{"candidate_id": "C0205", "city": "Peshawar", "years_exp": 0, "raw_skills": ["NodeJS", "sql"], "resume_text": "0 years experience. Skills: NodeJS, sql."}
+{"candidate_id": "C0206", "city": "Lahore", "years_exp": 0, "raw_skills": ["sklearn", "Git"], "resume_text": "0 years experience. Skills: sklearn, Git."}
+{"candidate_id": "C0207", "city": "Karachi", "years_exp": 2, "raw_skills": ["FastAPI", "Node.js", "Python", "sklearn", "ReactJS", "sql"], "resume_text": "2 years experience. Skills: FastAPI, Node.js, Python, sklearn, ReactJS, sql."}
+{"candidate_id": "C0208", "city": "Karachi", "years_exp": 0, "raw_skills": ["sql", "fast api"], "resume_text": "0 years experience. Skills: sql, fast api."}
+{"candidate_id": "C0209", "city": "Karachi", "years_exp": 7, "raw_skills": ["Docker", "SQL", "Git", "Python"], "resume_text": "7 years experience. Skills: Docker, SQL, Git, Python."}
+{"candidate_id": "C0210", "city": "Lahore", "years_exp": 5, "raw_skills": ["ReactJS", "Git"], "resume_text": "5 years experience. Skills: ReactJS, Git."}
+{"candidate_id": "C0211", "city": "Swabi", "years_exp": 0, "raw_skills": ["NodeJS", "sql"], "resume_text": "0 years experience. Skills: NodeJS, sql."}
+{"candidate_id": "C0212", "city": "Islamabad", "years_exp": 8, "raw_skills": ["Git", "sql", "Node.js"], "resume_text": "8 years experience. Skills: Git, sql, Node.js."}
+{"candidate_id": "C0213", "city": "Swabi", "years_exp": 3, "raw_skills": ["docker", "React"], "resume_text": "3 years experience. Skills: docker, React."}
+{"candidate_id": "C0214", "city": "Lahore", "years_exp": 4, "raw_skills": ["React", "scikit-learn", "SQL", "python ", "fast api"], "resume_text": "4 years experience. Skills: React, scikit-learn, SQL, python , fast api."}
+{"candidate_id": "C0215", "city": "Peshawar", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0216", "city": "Lahore", "years_exp": 1, "raw_skills": ["scikit-learn", "git ", "docker", "React"], "resume_text": "1 years experience. Skills: scikit-learn, git , docker, React."}
+{"candidate_id": "C0217", "city": "Swabi", "years_exp": 6, "raw_skills": ["ReactJS", "Docker", "sklearn"], "resume_text": "6 years experience. Skills: ReactJS, Docker, sklearn."}
+{"candidate_id": "C0218", "city": "Peshawar", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0219", "city": "Karachi", "years_exp": 0, "raw_skills": ["docker", "FastAPI"], "resume_text": "0 years experience. Skills: docker, FastAPI."}
+{"candidate_id": "C0220", "city": "Lahore", "years_exp": 8, "raw_skills": ["Node.js", "scikit-learn", "FastAPI", "React", "SQL", "python "], "resume_text": "8 years experience. Skills: Node.js, scikit-learn, FastAPI, React, SQL, python ."}
+{"candidate_id": "C0221", "city": "Lahore", "years_exp": 5, "raw_skills": ["Git", "PYTHON", "sklearn", "fast api", "React", "NodeJS"], "resume_text": "5 years experience. Skills: Git, PYTHON, sklearn, fast api, React, NodeJS."}
+{"candidate_id": "C0222", "city": "Islamabad", "years_exp": 7, "raw_skills": ["FastAPI", "scikit-learn"], "resume_text": "7 years experience. Skills: FastAPI, scikit-learn."}
+{"candidate_id": "C0223", "city": "Peshawar", "years_exp": 7, "raw_skills": ["Python", "Git", "fast api", "ReactJS", "sql", "NodeJS"], "resume_text": "7 years experience. Skills: Python, Git, fast api, ReactJS, sql, NodeJS."}
+{"candidate_id": "C0224", "city": "Karachi", "years_exp": 0, "raw_skills": ["sql", "Docker"], "resume_text": "0 years experience. Skills: sql, Docker."}
+{"candidate_id": "C0225", "city": "Karachi", "years_exp": 4, "raw_skills": ["sql", "docker", "NodeJS", "PYTHON", "sklearn"], "resume_text": "4 years experience. Skills: sql, docker, NodeJS, PYTHON, sklearn."}
+{"candidate_id": "C0226", "city": "Karachi", "years_exp": 1, "raw_skills": ["scikit-learn", "Node.js", "docker"], "resume_text": "1 years experience. Skills: scikit-learn, Node.js, docker."}
+{"candidate_id": "C0227", "city": "Swabi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0228", "city": "Peshawar", "years_exp": 0, "raw_skills": ["PYTHON", "Node.js"], "resume_text": "0 years experience. Skills: PYTHON, Node.js."}
+{"candidate_id": "C0229", "city": "Islamabad", "years_exp": 7, "raw_skills": ["fast api", "ReactJS", "Python", "NodeJS", "SQL", "Docker"], "resume_text": "7 years experience. Skills: fast api, ReactJS, Python, NodeJS, SQL, Docker."}
+{"candidate_id": "C0230", "city": "Lahore", "years_exp": 0, "raw_skills": ["sql", "docker"], "resume_text": "0 years experience. Skills: sql, docker."}
+{"candidate_id": "C0231", "city": "Islamabad", "years_exp": 4, "raw_skills": ["docker", "git ", "FastAPI", "ReactJS", "Node.js"], "resume_text": "4 years experience. Skills: docker, git , FastAPI, ReactJS, Node.js."}
+{"candidate_id": "C0232", "city": "Karachi", "years_exp": 7, "raw_skills": ["git ", "python ", "scikit-learn"], "resume_text": "7 years experience. Skills: git , python , scikit-learn."}
+{"candidate_id": "C0233", "city": "Islamabad", "years_exp": 0, "raw_skills": ["NodeJS"], "resume_text": "0 years experience. Skills: NodeJS."}
+{"candidate_id": "C0234", "city": "Swabi", "years_exp": 0, "raw_skills": ["fast api", "python "], "resume_text": "0 years experience. Skills: fast api, python ."}
+{"candidate_id": "C0235", "city": "Islamabad", "years_exp": 4, "raw_skills": ["FastAPI", "ReactJS"], "resume_text": "4 years experience. Skills: FastAPI, ReactJS."}
+{"candidate_id": "C0236", "city": "Swabi", "years_exp": 4, "raw_skills": ["FastAPI", "NodeJS"], "resume_text": "4 years experience. Skills: FastAPI, NodeJS."}
+{"candidate_id": "C0237", "city": "Peshawar", "years_exp": 8, "raw_skills": ["fast api", "sklearn", "sql", "docker", "git "], "resume_text": "8 years experience. Skills: fast api, sklearn, sql, docker, git ."}
+{"candidate_id": "C0238", "city": "Islamabad", "years_exp": 0, "raw_skills": ["git ", "React"], "resume_text": "0 years experience. Skills: git , React."}
+{"candidate_id": "C0239", "city": "Swabi", "years_exp": 5, "raw_skills": ["FastAPI", "Docker"], "resume_text": "5 years experience. Skills: FastAPI, Docker."}
+{"candidate_id": "C0240", "city": "Peshawar", "years_exp": 8, "raw_skills": ["ReactJS", "SQL", "NodeJS", "docker", "git ", "python "], "resume_text": "8 years experience. Skills: ReactJS, SQL, NodeJS, docker, git , python ."}
+{"candidate_id": "C0241", "city": "Swabi", "years_exp": 0, "raw_skills": ["SQL"], "resume_text": "0 years experience. Skills: SQL."}
+{"candidate_id": "C0242", "city": "Swabi", "years_exp": 4, "raw_skills": ["python ", "scikit-learn", "Git", "Docker", "React", "FastAPI"], "resume_text": "4 years experience. Skills: python , scikit-learn, Git, Docker, React, FastAPI."}
+{"candidate_id": "C0243", "city": "Swabi", "years_exp": 1, "raw_skills": ["git ", "Docker"], "resume_text": "1 years experience. Skills: git , Docker."}
+{"candidate_id": "C0244", "city": "Lahore", "years_exp": 5, "raw_skills": ["PYTHON", "sklearn"], "resume_text": "5 years experience. Skills: PYTHON, sklearn."}
+{"candidate_id": "C0245", "city": "Lahore", "years_exp": 7, "raw_skills": ["SQL", "Python", "ReactJS", "sklearn", "NodeJS"], "resume_text": "7 years experience. Skills: SQL, Python, ReactJS, sklearn, NodeJS."}
+{"candidate_id": "C0246", "city": "Swabi", "years_exp": 7, "raw_skills": ["Git", "scikit-learn", "Node.js", "docker", "sql"], "resume_text": "7 years experience. Skills: Git, scikit-learn, Node.js, docker, sql."}
+{"candidate_id": "C0247", "city": "Swabi", "years_exp": 6, "raw_skills": ["sql", "python "], "resume_text": "6 years experience. Skills: sql, python ."}
+{"candidate_id": "C0248", "city": "Lahore", "years_exp": 5, "raw_skills": ["Python", "NodeJS"], "resume_text": "5 years experience. Skills: Python, NodeJS."}
+{"candidate_id": "C0249", "city": "Karachi", "years_exp": 5, "raw_skills": ["Python", "Node.js", "sql", "Git"], "resume_text": "5 years experience. Skills: Python, Node.js, sql, Git."}
+{"candidate_id": "C0250", "city": "Lahore", "years_exp": 4, "raw_skills": ["React", "Docker", "sklearn", "SQL", "FastAPI", "git "], "resume_text": "4 years experience. Skills: React, Docker, sklearn, SQL, FastAPI, git ."}
+{"candidate_id": "C0251", "city": "Swabi", "years_exp": 3, "raw_skills": ["ReactJS", "Git", "sql", "PYTHON", "docker", "NodeJS"], "resume_text": "3 years experience. Skills: ReactJS, Git, sql, PYTHON, docker, NodeJS."}
+{"candidate_id": "C0252", "city": "Islamabad", "years_exp": 2, "raw_skills": ["scikit-learn", "React"], "resume_text": "2 years experience. Skills: scikit-learn, React."}
+{"candidate_id": "C0253", "city": "Islamabad", "years_exp": 0, "raw_skills": ["sql", "docker"], "resume_text": "0 years experience. Skills: sql, docker."}
+{"candidate_id": "C0254", "city": "Islamabad", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0255", "city": "Lahore", "years_exp": 2, "raw_skills": ["NodeJS", "git ", "PYTHON", "ReactJS"], "resume_text": "2 years experience. Skills: NodeJS, git , PYTHON, ReactJS."}
+{"candidate_id": "C0256", "city": "Lahore", "years_exp": 0, "raw_skills": ["NodeJS", "sklearn"], "resume_text": "0 years experience. Skills: NodeJS, sklearn."}
+{"candidate_id": "C0257", "city": "Swabi", "years_exp": 0, "raw_skills": ["Node.js"], "resume_text": "0 years experience. Skills: Node.js."}
+{"candidate_id": "C0258", "city": "Peshawar", "years_exp": 5, "raw_skills": ["sql", "Node.js", "Git", "Docker", "sklearn"], "resume_text": "5 years experience. Skills: sql, Node.js, Git, Docker, sklearn."}
+{"candidate_id": "C0259", "city": "Islamabad", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0260", "city": "Peshawar", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0261", "city": "Swabi", "years_exp": 6, "raw_skills": ["git ", "Python", "NodeJS"], "resume_text": "6 years experience. Skills: git , Python, NodeJS."}
+{"candidate_id": "C0262", "city": "Islamabad", "years_exp": 8, "raw_skills": ["Git", "sql", "fast api", "scikit-learn"], "resume_text": "8 years experience. Skills: Git, sql, fast api, scikit-learn."}
+{"candidate_id": "C0263", "city": "Peshawar", "years_exp": 0, "raw_skills": ["docker"], "resume_text": "0 years experience. Skills: docker."}
+{"candidate_id": "C0264", "city": "Swabi", "years_exp": 4, "raw_skills": ["docker", "fast api", "SQL"], "resume_text": "4 years experience. Skills: docker, fast api, SQL."}
+{"candidate_id": "C0265", "city": "Lahore", "years_exp": 5, "raw_skills": ["PYTHON", "Docker", "fast api"], "resume_text": "5 years experience. Skills: PYTHON, Docker, fast api."}
+{"candidate_id": "C0266", "city": "Swabi", "years_exp": 8, "raw_skills": ["git ", "Node.js", "docker", "sql", "React"], "resume_text": "8 years experience. Skills: git , Node.js, docker, sql, React."}
+{"candidate_id": "C0267", "city": "Swabi", "years_exp": 1, "raw_skills": ["React", "scikit-learn", "PYTHON", "sql", "Docker"], "resume_text": "1 years experience. Skills: React, scikit-learn, PYTHON, sql, Docker."}
+{"candidate_id": "C0268", "city": "Islamabad", "years_exp": 8, "raw_skills": ["Docker", "ReactJS", "FastAPI", "PYTHON", "scikit-learn"], "resume_text": "8 years experience. Skills: Docker, ReactJS, FastAPI, PYTHON, scikit-learn."}
+{"candidate_id": "C0269", "city": "Peshawar", "years_exp": 6, "raw_skills": ["sql", "Git", "Python", "FastAPI", "docker", "NodeJS"], "resume_text": "6 years experience. Skills: sql, Git, Python, FastAPI, docker, NodeJS."}
+{"candidate_id": "C0270", "city": "Islamabad", "years_exp": 1, "raw_skills": ["git ", "sql", "FastAPI", "python ", "Docker", "React"], "resume_text": "1 years experience. Skills: git , sql, FastAPI, python , Docker, React."}
+{"candidate_id": "C0271", "city": "Karachi", "years_exp": 8, "raw_skills": ["FastAPI", "sklearn", "NodeJS"], "resume_text": "8 years experience. Skills: FastAPI, sklearn, NodeJS."}
+{"candidate_id": "C0272", "city": "Peshawar", "years_exp": 4, "raw_skills": ["sql", "docker", "React"], "resume_text": "4 years experience. Skills: sql, docker, React."}
+{"candidate_id": "C0273", "city": "Karachi", "years_exp": 6, "raw_skills": ["PYTHON", "Docker", "Node.js", "React", "sql"], "resume_text": "6 years experience. Skills: PYTHON, Docker, Node.js, React, sql."}
+{"candidate_id": "C0274", "city": "Peshawar", "years_exp": 6, "raw_skills": ["git ", "sklearn", "Docker", "sql"], "resume_text": "6 years experience. Skills: git , sklearn, Docker, sql."}
+{"candidate_id": "C0275", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Node.js", "Docker", "git ", "SQL"], "resume_text": "3 years experience. Skills: Node.js, Docker, git , SQL."}
+{"candidate_id": "C0276", "city": "Karachi", "years_exp": 3, "raw_skills": ["React", "fast api", "scikit-learn", "Node.js", "git ", "docker"], "resume_text": "3 years experience. Skills: React, fast api, scikit-learn, Node.js, git , docker."}
+{"candidate_id": "C0277", "city": "Peshawar", "years_exp": 8, "raw_skills": ["Python", "React", "sql", "git ", "fast api"], "resume_text": "8 years experience. Skills: Python, React, sql, git , fast api."}
+{"candidate_id": "C0278", "city": "Karachi", "years_exp": 5, "raw_skills": ["Git", "NodeJS", "Python", "sklearn", "Docker"], "resume_text": "5 years experience. Skills: Git, NodeJS, Python, sklearn, Docker."}
+{"candidate_id": "C0279", "city": "Karachi", "years_exp": 2, "raw_skills": ["git ", "scikit-learn", "ReactJS", "PYTHON", "Docker", "NodeJS"], "resume_text": "2 years experience. Skills: git , scikit-learn, ReactJS, PYTHON, Docker, NodeJS."}
+{"candidate_id": "C0280", "city": "Peshawar", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0281", "city": "Peshawar", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0282", "city": "Swabi", "years_exp": 3, "raw_skills": ["fast api", "NodeJS"], "resume_text": "3 years experience. Skills: fast api, NodeJS."}
+{"candidate_id": "C0283", "city": "Karachi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0284", "city": "Islamabad", "years_exp": 1, "raw_skills": ["docker", "sklearn", "sql", "React", "Node.js", "fast api"], "resume_text": "1 years experience. Skills: docker, sklearn, sql, React, Node.js, fast api."}
+{"candidate_id": "C0285", "city": "Karachi", "years_exp": 8, "raw_skills": ["sql", "Node.js", "ReactJS"], "resume_text": "8 years experience. Skills: sql, Node.js, ReactJS."}
+{"candidate_id": "C0286", "city": "Peshawar", "years_exp": 6, "raw_skills": ["React", "fast api", "git ", "PYTHON"], "resume_text": "6 years experience. Skills: React, fast api, git , PYTHON."}
+{"candidate_id": "C0287", "city": "Karachi", "years_exp": 7, "raw_skills": ["PYTHON", "ReactJS", "docker", "Git"], "resume_text": "7 years experience. Skills: PYTHON, ReactJS, docker, Git."}
+{"candidate_id": "C0288", "city": "Islamabad", "years_exp": 8, "raw_skills": ["git ", "sql", "React"], "resume_text": "8 years experience. Skills: git , sql, React."}
+{"candidate_id": "C0289", "city": "Lahore", "years_exp": 1, "raw_skills": ["PYTHON", "git "], "resume_text": "1 years experience. Skills: PYTHON, git ."}
+{"candidate_id": "C0290", "city": "Islamabad", "years_exp": 3, "raw_skills": ["git ", "FastAPI", "PYTHON"], "resume_text": "3 years experience. Skills: git , FastAPI, PYTHON."}
+{"candidate_id": "C0291", "city": "Islamabad", "years_exp": 0, "raw_skills": ["NodeJS"], "resume_text": "0 years experience. Skills: NodeJS."}
+{"candidate_id": "C0292", "city": "Islamabad", "years_exp": 0, "raw_skills": ["sql", "PYTHON"], "resume_text": "0 years experience. Skills: sql, PYTHON."}
+{"candidate_id": "C0293", "city": "Lahore", "years_exp": 8, "raw_skills": ["React", "Docker", "Python"], "resume_text": "8 years experience. Skills: React, Docker, Python."}
+{"candidate_id": "C0294", "city": "Swabi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0295", "city": "Karachi", "years_exp": 7, "raw_skills": ["python ", "Docker"], "resume_text": "7 years experience. Skills: python , Docker."}
+{"candidate_id": "C0296", "city": "Islamabad", "years_exp": 6, "raw_skills": ["React", "Python", "docker"], "resume_text": "6 years experience. Skills: React, Python, docker."}
+{"candidate_id": "C0297", "city": "Karachi", "years_exp": 0, "raw_skills": [], "resume_text": "0 years experience. Skills: none listed."}
+{"candidate_id": "C0298", "city": "Peshawar", "years_exp": 0, "raw_skills": ["PYTHON", "scikit-learn"], "resume_text": "0 years experience. Skills: PYTHON, scikit-learn."}
+{"candidate_id": "C0299", "city": "Karachi", "years_exp": 2, "raw_skills": ["sql", "FastAPI", "scikit-learn"], "resume_text": "2 years experience. Skills: sql, FastAPI, scikit-learn."}
+{"candidate_id": "C0300", "city": "Karachi", "years_exp": 5, "raw_skills": ["ReactJS", "SQL", "FastAPI", "git ", "Node.js", "PYTHON"], "resume_text": "5 years experience. Skills: ReactJS, SQL, FastAPI, git , Node.js, PYTHON."}
